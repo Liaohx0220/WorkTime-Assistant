@@ -1,0 +1,1 @@
+export const routes=[['home','⌂','首页'],['calendar','□','日历'],['stats','▥','统计'],['payroll','¥','工资'],['settings','⚙','设置']];export const router={go:r=>{location.hash=r;window.dispatchEvent(new Event('routechange'))},current:()=>location.hash.slice(1)||'home'};

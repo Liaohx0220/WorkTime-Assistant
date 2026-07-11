@@ -1,0 +1,1 @@
+export const money=(n,c='CNY')=>new Intl.NumberFormat('zh-CN',{style:'currency',currency:c,minimumFractionDigits:2}).format(Number(n||0));export const hours=n=>`${Number(n||0).toFixed(1)} 小时`;export const escape=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[x]));

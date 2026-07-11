@@ -1,0 +1,1 @@
+export const toast=message=>{const e=document.createElement('div');e.className='toast';e.textContent=message;document.querySelector('#toast-region').append(e);setTimeout(()=>e.remove(),2600)};export const confirm=message=>window.confirm(message);

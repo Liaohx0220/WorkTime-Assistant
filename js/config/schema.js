@@ -1,0 +1,1 @@
+import{SCHEMA_VERSION}from'./defaults.js';import{STORE_SCHEMA}from'../services/db-service.js';export const schemaDefinition={schemaVersion:SCHEMA_VERSION,stores:STORE_SCHEMA,requiredFields:['id','createdAt','updatedAt','version']};
